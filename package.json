@@ -1,0 +1,21 @@
+{
+  "name": "dsh-plugin-circuitikz",
+  "description": "CircuitikZ circuit-diagram renderer for the dsh Web GUI (host render route + client turn-tail gallery)",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.bundle.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}
